@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Food placeholder</title>
+  <desc id="desc">A simple cafeteria meal illustration used when a food item has no image.</desc>
+  <rect width="800" height="600" fill="#f7f3eb"/>
+  <circle cx="400" cy="300" r="190" fill="#ffffff"/>
+  <circle cx="400" cy="300" r="148" fill="#dfe8dc"/>
+  <path d="M279 307c36-66 112-105 187-82 69 21 110 88 96 157H250c3-26 12-51 29-75z" fill="#2f6f4e"/>
+  <path d="M272 370h258c-24 45-72 76-127 76-56 0-105-30-131-76z" fill="#c94f3d"/>
+  <circle cx="336" cy="270" r="26" fill="#e2a93b"/>
+  <circle cx="457" cy="283" r="31" fill="#e2a93b"/>
+  <path d="M198 484h404" stroke="#17212b" stroke-width="22" stroke-linecap="round"/>
+  <path d="M596 205v176M638 205v176" stroke="#17212b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M170 207v171" stroke="#17212b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M136 207c0 44 68 44 68 0" fill="none" stroke="#17212b" stroke-width="18" stroke-linecap="round"/>
+</svg>
